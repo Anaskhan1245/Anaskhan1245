@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:143058,100:F96302&height=220&section=header&text=Anas%20Khan%20%E2%80%94%20Anee%20Flow&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20n8n%20Workflow%20Automation%20%E2%80%A2%20Freight%2C%203PL%20%26%20Finance%20Operations&descAlign=50&descSize=17&descAlignY=58" width="100%" alt="Anas Khan — Founder, Anee Flow"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:143058,100:F96302&height=215&section=header&text=Anas%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Founder%20at%20Anee%20Flow%20%7C%20n8n%20%E2%80%A2%20AI%20Automation%20%E2%80%A2%20Power%20BI&descAlign=50&descSize=18&descAlignY=58" width="100%" alt="Anas Khan — Founder at Anee Flow"/>
 
 <a href="https://aneeflow.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=3200&pause=900&color=F96302&center=true&vCenter=true&width=760&lines=Automate+Carrier+PDF+Invoice+Audits+with+Zero+AI+Math+Errors;Cut+Freight+Quote+Turnaround+from+Hours+to+Under+2+Minutes;Executive+Power+BI+Margin+Dashboards+%26+Weekly+AI+Briefs;100%25+Client-Owned+n8n+%26+AI+Pipelines+%E2%80%94+Deployed+in+7%E2%80%9314+Days" alt="Anee Flow Automation Highlights" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=18&duration=3000&pause=900&color=F96302&center=true&vCenter=true&width=680&lines=Automated+Carrier+PDF+Invoice+Audits+with+Zero+AI+Math+Errors;2-Minute+Inbound+Freight+Quote+%26+CRM+Agents+in+n8n;Executive+Power+BI+Margin+Dashboards+%26+Weekly+AI+Briefs;100%25+Client-Owned+Deployments+in+7+to+14+Days" alt="Anee Flow Highlights"/>
 </a>
 
-<br/>
+<p>
+  <a href="https://aneeflow.vercel.app/"><img src="https://img.shields.io/badge/Watch_3_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demos"/></a>
+  <a href="https://calendly.com/anaskhan82730/30min"><img src="https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white" alt="Book Audit"/></a>
+  <a href="https://www.linkedin.com/in/anas-data-analytics/"><img src="https://img.shields.io/badge/LinkedIn-Anas_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aneeflow@gmail.com"><img src="https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-[[https://img.shields.io/badge/Watch_3_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white]](https://aneeflow.vercel.app/)
-[[https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white]](https://calendly.com/anaskhan82730/30min)
-[[https://img.shields.io/badge/LinkedIn-Anas_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/anas-data-analytics/)
-[[https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:aneeflow@gmail.com)
-
-<br/>
-
-[https://img.shields.io/badge/Founder-Anee_Flow-F96302?style=flat-square]
-[https://img.shields.io/badge/Serving-US_%E2%80%A2_UK_%E2%80%A2_UAE_%E2%80%A2_Global-0B1F3A?style=flat-square]
-[https://img.shields.io/badge/Deployment-100%25_Client--Owned-16A34A?style=flat-square]
-[https://komarev.com/ghpvc/?username=Anaskhan1245&color=F96302&style=flat-square&label=Profile+Views]
+<p>
+  <img src="https://img.shields.io/badge/Founder-Anee_Flow-F96302?style=flat-square" alt="Founder"/>
+  <img src="https://img.shields.io/badge/Serving-US_%E2%80%A2_UK_%E2%80%A2_UAE_%E2%80%A2_Global-0B1F3A?style=flat-square" alt="Global"/>
+  <img src="https://img.shields.io/badge/Deployment-100%25_Client--Owned-16A34A?style=flat-square" alt="Client Owned"/>
+  <img src="https://komarev.com/ghpvc/?username=Anaskhan1245&color=F96302&style=flat-square&label=Profile+Views" alt="Profile Views"/>
+</p>
 
 </div>
 
@@ -28,11 +28,11 @@
 
 I'm **Anas Khan**, Founder of **[Anee Flow](https://aneeflow.vercel.app/)** — an AI & Data Automation agency built for **Freight Brokers, 3PLs, Logistics Operators, and Finance Ops teams** across the **US, UK, UAE/Dubai, and Australia**.
 
-Most operations teams still lose hours (and hidden margin) every week to manual carrier PDF invoice checking, slow RFQ quote replies, and disconnected spreadsheets. We replace that manual busywork with **production n8n + LLM + Power BI pipelines** engineered around three strict rules:
+Operations teams lose hours (and hidden margin) every week checking carrier PDF invoices manually, replying late to RFQ quotes, and stitching together spreadsheets. We replace that manual work with **production n8n + LLM + Power BI pipelines** built on three rules:
 
-- **AI reads messy documents; deterministic JavaScript/Python handles 100% of the math** — zero LLM arithmetic hallucinations.
-- **100% Client-Owned Infrastructure** — deployed directly inside your own n8n workspace and API accounts via a 15-minute OAuth screen-share (we never ask for email passwords).
-- **Human-in-the-Loop Control** — overcharge alerts and customer quote drafts always wait for your team's approval before money or emails move.
+- **AI reads messy PDFs; deterministic JavaScript/Python handles 100% of the math** — zero LLM arithmetic hallucinations.
+- **100% Client-Owned Infrastructure** — deployed directly into your own n8n workspace and Google Workspace via a 15-minute OAuth screen-share (zero email passwords shared).
+- **Human-in-the-Loop Control** — overcharge alerts and customer quote drafts always wait for your team's sign-off.
 
 ---
 
@@ -42,11 +42,15 @@ Most operations teams still lose hours (and hidden margin) every week to manual 
 
 **n8n · Gemini / OpenAI API · JavaScript · Gmail API · Google Sheets**
 
+<a href="https://github.com/Anaskhan1245/n8n-freight-invoice-auditor">
+  <img src="https://aneeflow.vercel.app/poster.jpg" alt="Anee Flow — Automated Carrier PDF Invoice Audit Demo" width="880"/>
+</a>
+
 | Pipeline Layer | What It Does |
 |---|---|
-| **1. Trigger & Parse** | Watches Gmail for incoming carrier PDF invoices and extracts structured line items (Load ID, Lane, Base Rate, Fuel, Detention, Billed Total) |
-| **2. Deterministic Math** | JavaScript Code node validates billed charges against contracted Google Sheets Rate Cards — **zero AI math errors** |
-| **3. Instant Overcharge Alert** | Flags variances automatically (`$420` overcharge caught in sample batch), logs every invoice, and emails finance for one-click review |
+| **1. Trigger & Parse** | Watches Gmail for incoming carrier PDF invoices and extracts structured fields (Load ID, Lane, Base Rate, Fuel, Detention, Billed Total) |
+| **2. Deterministic Math** | JavaScript Code node validates every charge against contracted Google Sheets Rate Cards — **zero AI math errors** |
+| **3. Instant Overcharge Alert** | Flags variances automatically (`$420` overcharge caught in sample batch), logs every invoice, and emails finance for one-click approval |
 
 **Workflow:** `Gmail PDF → Extract Text → LLM JSON Schema → JS Rate-Card Check → Audit Sheet → Overcharge Alert Email`
 
@@ -58,9 +62,13 @@ Most operations teams still lose hours (and hidden margin) every week to manual 
 
 **Microsoft Power BI · DAX · Power Query · n8n · HTML Email Automation · Google Sheets**
 
-- Connects live **Flagged, Disputed, and Credit Recovery** logs (`$2,600+` in sample billing discrepancies tracked across disputed loads) directly to leadership reporting.
-- Automated **Monday 8:00 AM HTML Executive Brief** delivered via n8n summarizing weekly spend, open carrier disputes, and margin leaks.
-- Interactive **2-page Microsoft Power BI Margin Dashboard** giving operations leaders instant visibility by carrier, lane, and variance rate.
+<a href="https://aneeflow.vercel.app/">
+  <img src="https://aneeflow.vercel.app/poster2.jpg" alt="Anee Flow — Freight Margin & Carrier Overcharge Power BI Dashboard" width="880"/>
+</a>
+
+- Connects live **Flagged, Disputed, and Credit Recovery** logs (`$2,600+` in sample billing discrepancies tracked across disputed loads) directly to executive reporting.
+- Automated **Monday 8:00 AM HTML Executive Brief** delivered via n8n summarizing weekly spend, open disputes, and margin leaks.
+- Interactive **2-page Microsoft Power BI Margin Dashboard** giving leadership instant visibility by carrier, lane, and variance rate.
 
 **[Watch 60-Sec Live Demo →](https://aneeflow.vercel.app/)**
 
@@ -70,8 +78,12 @@ Most operations teams still lose hours (and hidden margin) every week to manual 
 
 **n8n · LLM API · JavaScript · Google Sheets CRM · Gmail API**
 
+<a href="https://aneeflow.vercel.app/">
+  <img src="https://aneeflow.vercel.app/poster3.jpg" alt="Anee Flow — Inbound Freight Quote & Lead-Response AI Agent" width="880"/>
+</a>
+
 - Cuts inbound shipper quote turnaround from hours to **under 2 minutes** while keeping your team in full control.
-- Extracts origin, destination, weight, and equipment type from incoming emails, looks up base carrier rates from a live Rate Card, computes target margins in code, logs the lead to your CRM Sheet, and generates a ready-to-send **Gmail Draft** (or missing-info follow-up).
+- Extracts origin, destination, weight, and equipment type from incoming emails, looks up base carrier rates from a live Rate Card, computes target margins in code, logs leads to your CRM Sheet, and generates ready-to-send **Gmail Drafts**.
 
 **[Watch 60-Sec Live Demo →](https://aneeflow.vercel.app/)**
 
@@ -79,14 +91,14 @@ Most operations teams still lose hours (and hidden margin) every week to manual 
 
 ## 📊 Selected Data Engineering & BI Case Studies
 
-Prior to launching Anee Flow, I engineered end-to-end SQL, Python, Azure, and Power BI analytics systems across logistics, retail, and financial risk—giving our automation pipelines real enterprise data rigor.
-
 <details open>
 <summary><strong>01 · QuickKart — End-to-End Retail Analytics & Cloud Pipeline (829K+ Records · $14.44M Sales)</strong></summary>
 
 <br/>
 
-[<img src="https://raw.githubusercontent.com/Anaskhan1245/quickkart-retail-analytics-portfolio/main/dashboard_screenshots/01_Executive_Overview.png" alt="QuickKart Power BI Executive Overview" width="850"/>](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)
+<a href="https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio">
+  <img src="https://raw.githubusercontent.com/Anaskhan1245/quickkart-retail-analytics-portfolio/main/dashboard_screenshots/01_Executive_Overview.png" alt="QuickKart Power BI Executive Overview" width="850"/>
+</a>
 
 - Built automated Python PASS/BLOCKED quality checks + scheduled **GitHub Actions → Neon PostgreSQL → Power BI Service** pipeline across 5 report pages and 15 UAT test cases.
 - **[View Repository & 5 Dashboards →](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)**
@@ -98,9 +110,11 @@ Prior to launching Anee Flow, I engineered end-to-end SQL, Python, Azure, and Po
 
 <br/>
 
-[[https://raw.githubusercontent.com/Anaskhan1245/logistics-delivery-performance-analytics/main/5-Dashboard_Screenshots/1-Executive_Overview.png]](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)
+<a href="https://github.com/Anaskhan1245/logistics-delivery-performance-analytics">
+  <img src="https://raw.githubusercontent.com/Anaskhan1245/logistics-delivery-performance-analytics/main/5-Dashboard_Screenshots/1-Executive_Overview.png" alt="Logistics Executive Overview" width="850"/>
+</a>
 
-- Analysed **66K+ unique logistics orders** using Python & PostgreSQL (CTEs, window functions) and built a 3-page Power BI delivery SLA dashboard surfacing a **54.82% late-delivery rate**.
+- Analysed **66K+ unique logistics orders** using Python & PostgreSQL and built a 3-page Power BI delivery SLA dashboard surfacing a **54.82% late-delivery rate**.
 - **[View Logistics Analytics Project →](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)**
 
 </details>
@@ -110,7 +124,9 @@ Prior to launching Anee Flow, I engineered end-to-end SQL, Python, Azure, and Po
 
 <br/>
 
-[[https://raw.githubusercontent.com/Anaskhan1245/azure-financial-fraud-analytics/main/images/1-Overview%20and%20Risk.png]](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)
+<a href="https://github.com/Anaskhan1245/azure-financial-fraud-analytics">
+  <img src="https://raw.githubusercontent.com/Anaskhan1245/azure-financial-fraud-analytics/main/images/1-Overview%20and%20Risk.png" alt="Azure Financial Risk Dashboard" width="850"/>
+</a>
 
 - Processed **6.36M+ financial transactions** from **ADLS Gen2 → Azure Data Factory → Azure SQL → Power BI**, flagging **8,213 fraud-labelled records**.
 - **[View Azure Fraud Analytics Project →](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)**
@@ -148,12 +164,14 @@ Running a **freight brokerage, 3PL, logistics desk, or finance operations team**
 
 <div align="center">
 
-[[https://img.shields.io/badge/Watch_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white]](https://aneeflow.vercel.app/)
-[[https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white]](https://calendly.com/anaskhan82730/30min)
-[[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/anas-data-analytics/)
-[[https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:aneeflow@gmail.com)
+<p>
+  <a href="https://aneeflow.vercel.app/"><img src="https://img.shields.io/badge/Watch_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demos"/></a>
+  <a href="https://calendly.com/anaskhan82730/30min"><img src="https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white" alt="Book Audit"/></a>
+  <a href="https://www.linkedin.com/in/anas-data-analytics/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aneeflow@gmail.com"><img src="https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-**Anee Flow · Automate • Optimize • Scale**
+<p><strong>Anee Flow · Automate • Optimize • Scale</strong></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:143058,100:F96302&height=110&section=footer" width="100%" alt="Anee Flow Footer Wave"/>
 
