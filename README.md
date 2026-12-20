@@ -1,188 +1,160 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:2563EB&height=215&section=header&text=Anas%20Khan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Data%20Analyst%20%7C%20SQL%20%E2%80%A2%20Power%20BI%20%E2%80%A2%20Python%20%E2%80%A2%20Advanced%20Excel%20%E2%80%A2%20Cloud%20Analytics&descAlign=50&descSize=18&descAlignY=57" width="100%" alt="Anas Khan — Data Analyst"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:143058,100:F96302&height=220&section=header&text=Anas%20Khan%20%E2%80%94%20Anee%20Flow&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20n8n%20Workflow%20Automation%20%E2%80%A2%20Freight%2C%203PL%20%26%20Finance%20Operations&descAlign=50&descSize=17&descAlignY=58" width="100%" alt="Anas Khan — Founder, Anee Flow"/>
 
-### Turning data into reliable reports, actionable insights and business decisions
+<a href="https://aneeflow.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&duration=3200&pause=900&color=F96302&center=true&vCenter=true&width=760&lines=Automate+Carrier+PDF+Invoice+Audits+with+Zero+AI+Math+Errors;Cut+Freight+Quote+Turnaround+from+Hours+to+Under+2+Minutes;Executive+Power+BI+Margin+Dashboards+%26+Weekly+AI+Briefs;100%25+Client-Owned+n8n+%26+AI+Pipelines+%E2%80%94+Deployed+in+7%E2%80%9314+Days" alt="Anee Flow Automation Highlights" />
+</a>
 
-**Data Analyst · BI Analyst · MIS / Reporting Analyst · Analytics Associate**
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_Projects-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://anaskhan-analyst.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-data-analytics/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anaskhan82730@gmail.com)
+[[https://img.shields.io/badge/Watch_3_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white]](https://aneeflow.vercel.app/)
+[[https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white]](https://calendly.com/anaskhan82730/30min)
+[[https://img.shields.io/badge/LinkedIn-Anas_Khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/anas-data-analytics/)
+[[https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:aneeflow@gmail.com)
 
-![Immediate Joiner](https://img.shields.io/badge/Availability-Immediate_Joiner-16A34A?style=flat-square)
-![Relocation](https://img.shields.io/badge/Open_to_Work-Delhi_NCR-2563EB?style=flat-square)
-![Location](https://img.shields.io/badge/Location-Firozabad%2C_UP-64748B?style=flat-square)
-![Profile Views](https://komarev.com/ghpvc/?username=Anaskhan1245&color=2563EB&style=flat-square&label=Profile+Views)
+<br/>
+
+[https://img.shields.io/badge/Founder-Anee_Flow-F96302?style=flat-square]
+[https://img.shields.io/badge/Serving-US_%E2%80%A2_UK_%E2%80%A2_UAE_%E2%80%A2_Global-0B1F3A?style=flat-square]
+[https://img.shields.io/badge/Deployment-100%25_Client--Owned-16A34A?style=flat-square]
+[https://komarev.com/ghpvc/?username=Anaskhan1245&color=F96302&style=flat-square&label=Profile+Views]
 
 </div>
 
 ---
 
-## 👋 About Me
+## ⚡ About Anee Flow
 
-I'm a **BCA 2026 graduate and Data Analyst** with internship experience in sales, inventory and operational reporting. I use **SQL / PostgreSQL, Power BI, DAX, Power Query, Python and Advanced Excel** to clean data, validate results, build KPI dashboards and improve recurring reports.
+I'm **Anas Khan**, Founder of **[Anee Flow](https://aneeflow.vercel.app/)** — an AI & Data Automation agency built for **Freight Brokers, 3PLs, Logistics Operators, and Finance Ops teams** across the **US, UK, UAE/Dubai, and Australia**.
 
-At **Jivik Interio**, I worked with **50,000+ rows** of business data and automated recurring preparation in Power Query, saving **10+ hours of manual reporting work per week**. Alongside internship work, I build end-to-end portfolio projects that demonstrate the complete analytics lifecycle—from requirements and data quality to cloud storage, reporting and UAT.
+Most operations teams still lose hours (and hidden margin) every week to manual carrier PDF invoice checking, slow RFQ quote replies, and disconnected spreadsheets. We replace that manual busywork with **production n8n + LLM + Power BI pipelines** engineered around three strict rules:
 
-**Currently seeking:** Data Analyst, BI Analyst, MIS Analyst, Reporting Analyst and Analytics Associate roles. **Available to join immediately**; open to opportunities in **Delhi NCR**.
+- **AI reads messy documents; deterministic JavaScript/Python handles 100% of the math** — zero LLM arithmetic hallucinations.
+- **100% Client-Owned Infrastructure** — deployed directly inside your own n8n workspace and API accounts via a 15-minute OAuth screen-share (we never ask for email passwords).
+- **Human-in-the-Loop Control** — overcharge alerts and customer quote drafts always wait for your team's approval before money or emails move.
 
 ---
 
-## 🚀 Featured Analytics Projects
+## 🚀 Live Anee Flow Automation Systems
 
-### 01 · QuickKart — End-to-End Retail Analytics & Cloud Automation ⭐
+### 01 · Automated Carrier PDF Invoice Auditor (`n8n + LLM + Deterministic JS`) ⭐
 
-**SQL · PostgreSQL · Python · Power BI · DAX · Power Query · Advanced Excel · GitHub Actions · Neon · Business Analysis**
+**n8n · Gemini / OpenAI API · JavaScript · Gmail API · Google Sheets**
 
-[<img src="https://raw.githubusercontent.com/Anaskhan1245/quickkart-retail-analytics-portfolio/main/dashboard_screenshots/01_Executive_Overview.png" alt="QuickKart — Power BI Executive Overview showing sales, profit, margin and city analysis" width="900"/>](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)
-
-| Historical retail analytics | Simulated daily cloud pipeline |
+| Pipeline Layer | What It Does |
 |---|---|
-| **829,262** historical sales records | **50** simulated stores |
-| **$14.44M** sales · **$4.01M** gross profit | **1,500** simulated daily POS transactions per batch |
-| **27.79%** gross profit margin | Scheduled GitHub Actions + Neon PostgreSQL |
-| **5** Power BI report pages | **15** documented UAT test cases |
+| **1. Trigger & Parse** | Watches Gmail for incoming carrier PDF invoices and extracts structured line items (Load ID, Lane, Base Rate, Fuel, Detention, Billed Total) |
+| **2. Deterministic Math** | JavaScript Code node validates billed charges against contracted Google Sheets Rate Cards — **zero AI math errors** |
+| **3. Instant Overcharge Alert** | Flags variances automatically (`$420` overcharge caught in sample batch), logs every invoice, and emails finance for one-click review |
 
-- Built an end-to-end retail analytics workflow covering **business requirements, SQL analysis, Excel MIS, Power BI dashboards and data quality**.
-- Developed **Python PASS/BLOCKED validation** for missing store files, duplicate sale IDs, invalid units/dates and unknown master IDs.
-- Configured **GitHub Actions** for scheduled cloud processing, loaded approved daily records into **Neon PostgreSQL**, and configured **Power BI Service scheduled refresh**.
-- Documented **AS-IS / TO-BE processes, BPMN, BRD / FRD and 15 UAT test cases**.
+**Workflow:** `Gmail PDF → Extract Text → LLM JSON Schema → JS Rate-Card Check → Audit Sheet → Overcharge Alert Email`
 
-**Workflow:** `Simulated POS data → Python quality checks → PASS / BLOCKED → Neon PostgreSQL → Power BI reporting`
+**[Explore Open-Source Starter Workflow (.json) →](https://github.com/Anaskhan1245/n8n-freight-invoice-auditor)** · **[Watch 60-Sec Live Demo →](https://aneeflow.vercel.app/)**
 
-> **Data transparency:** The historical dataset is used for retail analysis; the 50-store daily POS feed is **simulated**, not a live connection to real stores. Historical KPIs and approved daily batch counts refer to different datasets.
+---
 
-**[Explore QuickKart: code, 5 dashboards, automation proof & UAT →](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)**
+### 02 · Executive Freight Margin Dashboard & Weekly AI Brief (`Power BI + n8n`)
 
-<details>
-<summary><strong>View cloud automation evidence and process documentation</strong></summary>
+**Microsoft Power BI · DAX · Power Query · n8n · HTML Email Automation · Google Sheets**
 
-- [GitHub Actions scheduled-run evidence](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio/tree/main/automation)
-- [Power BI dashboard screenshots](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio/tree/main/dashboard_screenshots)
-- [Business analysis process diagrams and UAT workbook](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio/tree/main/business_analysis)
+- Connects live **Flagged, Disputed, and Credit Recovery** logs (`$2,600+` in sample billing discrepancies tracked across disputed loads) directly to leadership reporting.
+- Automated **Monday 8:00 AM HTML Executive Brief** delivered via n8n summarizing weekly spend, open carrier disputes, and margin leaks.
+- Interactive **2-page Microsoft Power BI Margin Dashboard** giving operations leaders instant visibility by carrier, lane, and variance rate.
+
+**[Watch 60-Sec Live Demo →](https://aneeflow.vercel.app/)**
+
+---
+
+### 03 · Inbound Freight Quote & Lead-Response AI Agent (`n8n + CRM + Gmail Drafts`)
+
+**n8n · LLM API · JavaScript · Google Sheets CRM · Gmail API**
+
+- Cuts inbound shipper quote turnaround from hours to **under 2 minutes** while keeping your team in full control.
+- Extracts origin, destination, weight, and equipment type from incoming emails, looks up base carrier rates from a live Rate Card, computes target margins in code, logs the lead to your CRM Sheet, and generates a ready-to-send **Gmail Draft** (or missing-info follow-up).
+
+**[Watch 60-Sec Live Demo →](https://aneeflow.vercel.app/)**
+
+---
+
+## 📊 Selected Data Engineering & BI Case Studies
+
+Prior to launching Anee Flow, I engineered end-to-end SQL, Python, Azure, and Power BI analytics systems across logistics, retail, and financial risk—giving our automation pipelines real enterprise data rigor.
+
+<details open>
+<summary><strong>01 · QuickKart — End-to-End Retail Analytics & Cloud Pipeline (829K+ Records · $14.44M Sales)</strong></summary>
+
+<br/>
+
+[<img src="https://raw.githubusercontent.com/Anaskhan1245/quickkart-retail-analytics-portfolio/main/dashboard_screenshots/01_Executive_Overview.png" alt="QuickKart Power BI Executive Overview" width="850"/>](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)
+
+- Built automated Python PASS/BLOCKED quality checks + scheduled **GitHub Actions → Neon PostgreSQL → Power BI Service** pipeline across 5 report pages and 15 UAT test cases.
+- **[View Repository & 5 Dashboards →](https://github.com/Anaskhan1245/quickkart-retail-analytics-portfolio)**
 
 </details>
 
----
-
-### 02 · Azure Financial Transaction Risk & Fraud Analytics
-
-**Python · ADLS Gen2 · Azure Data Factory · Azure SQL · Power BI · DAX**
-
-[![Financial transaction risk overview](https://raw.githubusercontent.com/Anaskhan1245/azure-financial-fraud-analytics/main/images/1-Overview%20and%20Risk.png)](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)
-
-- Cleaned and transformed **6.36M+ financial transactions** using Python, then loaded prepared data from **ADLS Gen2 into Azure SQL through Azure Data Factory**, reconciling source and destination counts.
-- Validated transaction counts and identified **8,213 fraud-labelled records** with SQL (approximately **0.13%** of transactions).
-- Built a **two-page Power BI dashboard**, comparing a **1.20% high-value fraud rate** with the **0.13% overall rate** to support risk review.
-
-**[View Azure Fraud Analytics Project →](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)**
-
 <details>
-<summary><strong>View insights and recommendations dashboard</strong></summary>
+<summary><strong>02 · Logistics Delivery Performance Analytics (66K+ Orders · PostgreSQL & Power BI)</strong></summary>
 
-![Insights and recommendations](https://raw.githubusercontent.com/Anaskhan1245/azure-financial-fraud-analytics/main/images/2-Insights%20and%20Recommendations.png)
+<br/>
+
+[[https://raw.githubusercontent.com/Anaskhan1245/logistics-delivery-performance-analytics/main/5-Dashboard_Screenshots/1-Executive_Overview.png]](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)
+
+- Analysed **66K+ unique logistics orders** using Python & PostgreSQL (CTEs, window functions) and built a 3-page Power BI delivery SLA dashboard surfacing a **54.82% late-delivery rate**.
+- **[View Logistics Analytics Project →](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)**
 
 </details>
 
----
+<details>
+<summary><strong>03 · Azure Financial Transaction Risk & Fraud Analytics (6.36M+ Transactions)</strong></summary>
 
-### 03 · Logistics Delivery Performance Analytics
+<br/>
 
-**Python · PostgreSQL · SQL · Power BI**
+[[https://raw.githubusercontent.com/Anaskhan1245/azure-financial-fraud-analytics/main/images/1-Overview%20and%20Risk.png]](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)
 
-[![Logistics executive overview](https://raw.githubusercontent.com/Anaskhan1245/logistics-delivery-performance-analytics/main/5-Dashboard_Screenshots/1-Executive_Overview.png)](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)
+- Processed **6.36M+ financial transactions** from **ADLS Gen2 → Azure Data Factory → Azure SQL → Power BI**, flagging **8,213 fraud-labelled records**.
+- **[View Azure Fraud Analytics Project →](https://github.com/Anaskhan1245/azure-financial-fraud-analytics)**
 
-- Prepared and analysed approximately **66K unique orders** using Python and PostgreSQL; identified a **54.82% late-delivery rate**.
-- Used **CTEs, window functions and CASE WHEN** to compare actual vs. scheduled shipping durations, measuring a **0.57-day average shipping gap**.
-- Built a **three-page Power BI dashboard** comparing shipping modes and segments; First Class and Second Class late-delivery rates were **95.27%** and **76.72%**, respectively.
-
-**[View Logistics Analytics Project →](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)**
-
----
-
-### 04 · E-Commerce Analytics Dashboard
-
-**Power BI · DAX · Power Query**
-
-[![E-commerce dashboard](https://raw.githubusercontent.com/Anaskhan1245/E-Commerce-Analytics-PowerBI/main/Dashboard/Dashbaord%20%281%29.png)](https://github.com/Anaskhan1245/E-Commerce-Analytics-PowerBI)
-
-- Cleaned and transformed product and seller data with **Power Query**, analysing approximately **80K products** in Power BI.
-- Flagged **803 low-stock products** and ranked top products by calculated revenue using **DAX**.
-- Built a **two-page dashboard** combining revenue, inventory, pricing and delivery analysis; observed **6.01 days** average delivery time.
-
-**[View E-Commerce Analytics Project →](https://github.com/Anaskhan1245/E-Commerce-Analytics-PowerBI)**
+</details>
 
 <details>
-<summary><strong>Explore more Power BI and analytics projects</strong></summary>
+<summary><strong>04 · More Power BI & SQL Analytics Systems</strong></summary>
 
-| Project | Focus | Tools |
+| Project | Focus | Stack |
 |---|---|---|
-| [Business Performance & Profitability](https://github.com/Anaskhan1245/Sales-Performance-Analysis-Dashboard-Power-BI-Business-Intelligence) | Revenue, margins, discounts and regions | Power BI, SQL, DAX |
-| [Olist E-Commerce Analysis](https://github.com/Anaskhan1245/Olist-Ecommerce-Data-Analysis) | Customer behaviour, orders, delivery and sellers | SQL, Python, Power BI |
-| [HR Attrition Analytics](https://github.com/Anaskhan1245/HR-Attrition-Analysis-Dashboard-Power-BI-Employee-Analytics) | Employee turnover and workforce segments | Power BI, DAX |
-| [Smartphone Sales Dashboard](https://github.com/Anaskhan1245/Smartphone-Sales-Dashboard-PowerBI) | Brand, region and sales performance | Power BI, DAX, Power Query |
+| [E-Commerce Analytics Dashboard](https://github.com/Anaskhan1245/E-Commerce-Analytics-PowerBI) | 80K+ products, revenue, inventory & delivery SLAs | Power BI, DAX, Power Query |
+| [Business Performance & Profitability](https://github.com/Anaskhan1245/Sales-Performance-Analysis-Dashboard-Power-BI-Business-Intelligence) | Revenue, margins, discounts & regional P&L | Power BI, SQL, DAX |
+| [Olist E-Commerce Analysis](https://github.com/Anaskhan1245/Olist-Ecommerce-Data-Analysis) | Customer behaviour, orders & seller performance | SQL, Python, Power BI |
+| [HR Attrition Analytics](https://github.com/Anaskhan1245/HR-Attrition-Analysis-Dashboard-Power-BI-Employee-Analytics) | Employee turnover & workforce segmentation | Power BI, DAX |
 
 </details>
 
 ---
 
-## 💼 Professional Experience
+## 🛠️ Core Stack & Capabilities
 
-### Data Analyst Intern — Jivik Interio
-*November 2025 – June 2026 · Firozabad, Uttar Pradesh*
-
-- Cleaned and combined **50,000+ rows** of sales, inventory and operational data using PostgreSQL, Python and Excel for recurring reports.
-- Discussed reporting needs with the business team and built Power BI dashboards for revenue, footfall and conversion tracking.
-- Automated repeatable Power Query preparation, saving **10+ hours per week** of manual reporting work.
-- Checked missing values, duplicates and discrepancies; reconciled report totals against source records.
-
-### Logistics Data Analyst Intern — YuvaIntern
-*July 2026 – August 2026 · Remote · Four-week project-based internship*
-
-- Analysed approximately **66K unique orders** using Python and SQL.
-- Identified shipping delays and built a **three-page Power BI delivery performance dashboard**.
-- [View internship project](https://github.com/Anaskhan1245/logistics-delivery-performance-analytics)
-
----
-
-## 🛠️ Technical Skills
-
-| Area | Tools & techniques |
+| Domain | Technologies |
 |---|---|
-| **SQL & Databases** | PostgreSQL, Azure SQL, joins, CTEs, window functions, CASE WHEN, aggregation, data validation |
-| **Business Intelligence** | Power BI, DAX, Power Query, data modelling, KPI dashboards, interactive reporting |
-| **Python & Analytics** | Python, Pandas, NumPy, data cleaning, transformations, EDA |
-| **Advanced Excel / MIS** | Pivot Tables, XLOOKUP, SUMIFS, COUNTIFS, INDEX-MATCH, Power Query, reconciliation |
-| **Cloud & Automation** | GitHub Actions, Neon PostgreSQL, ADLS Gen2, Azure Data Factory, scheduled reporting |
-| **Business Analysis** | Requirements gathering, BRD/FRD, AS-IS / TO-BE, BPMN, UAT, process improvement |
+| **Workflow & AI Automation** | n8n, OpenAI / Gemini APIs, JavaScript Code Nodes, Webhooks, REST APIs, Gmail & Workspace OAuth |
+| **Business Intelligence** | Microsoft Power BI, DAX, Power Query, Automated Executive Briefs, KPI Data Modelling |
+| **Data & Databases** | SQL (PostgreSQL, Azure SQL), Python (Pandas, NumPy), Advanced Excel & Google Sheets |
+| **Cloud & Delivery** | Azure Data Factory, ADLS Gen2, Neon PostgreSQL, GitHub Actions, BRD/FRD & UAT Handover |
 
 ---
 
-## 🎓 Education & Certifications
+## 📬 Work With Anee Flow
 
-**Bachelor of Computer Applications (BCA)** · J.S University, Shikohabad, Uttar Pradesh · **2023–2026**
-
-- **SQL (Basic, Intermediate & Advanced)** — HackerRank, 2026
-- **Python (Basic)** — HackerRank, 2026
-- **Power BI Data Modelling Basics** — Simplilearn SkillUp, 2026
-- **Artificial Intelligence – Data Engineering Analyst** — NASSCOM & Skill India Digital Hub, 2026
-- **TCS iON NQT – IT** — August 2026
-
----
-
-## 📬 Let's Connect
-
-I'm open to **Data Analyst, BI Analyst, MIS Analyst, Reporting Analyst and Analytics Associate** opportunities across **Delhi, Noida, Gurugram and Greater Noida**. I'm an **immediate joiner**.
+Running a **freight brokerage, 3PL, logistics desk, or finance operations team** still auditing carrier PDFs or drafting quotes manually? Let's map out a 7–14 day pilot deployed directly inside your own workspace.
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://anaskhan-analyst.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-data-analytics/)
-[![Email](https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anaskhan82730@gmail.com)
+[[https://img.shields.io/badge/Watch_Live_Demos-aneeflow.vercel.app-F96302?style=for-the-badge&logo=vercel&logoColor=white]](https://aneeflow.vercel.app/)
+[[https://img.shields.io/badge/Book_Free_15--Min_Audit-Calendly-0B1F3A?style=for-the-badge&logo=calendly&logoColor=white]](https://calendly.com/anaskhan82730/30min)
+[[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/anas-data-analytics/)
+[[https://img.shields.io/badge/Email-aneeflow%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:aneeflow@gmail.com)
 
-**Immediate Joiner · Open to Relocate to Delhi NCR**
+**Anee Flow · Automate • Optimize • Scale**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:2563EB&height=100&section=footer" width="100%" alt="Blue wave footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:143058,100:F96302&height=110&section=footer" width="100%" alt="Anee Flow Footer Wave"/>
 
 </div>
